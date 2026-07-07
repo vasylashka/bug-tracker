@@ -295,7 +295,7 @@ fun BugTrackerScreen(
                         viewModel.createIssue()
                         showCreateDialog = false
                     },
-                    enabled = draftTitle.trim().isNotEmpty(),
+                    enabled = draftTitle.trim().isNotEmpty() && draftTitle.length <= 80,
                     modifier = Modifier.testTag("submit_issue_button")
                 ) {
                     Text("Submit Ticket")
